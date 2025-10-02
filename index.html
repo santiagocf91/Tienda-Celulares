@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tienda de Celulares</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>📱 Celulares Express</h1>
+  <nav>
+    <a href="#catalogo">Catálogo</a>
+    <a href="#ofertas">Ofertas</a>
+    <a href="#contacto">Contacto</a>
+    <a href="#" id="carrito-btn">🛒 Carrito (<span id="contador">0</span>)</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Los mejores smartphones al mejor precio</h2>
+  <a href="#catalogo" class="btn">Ver catálogo</a>
+</section>
+
+<section id="catalogo" class="catalogo">
+  <h2>Catálogo</h2>
+
+  <div class="producto">
+    <img src="img/iphone.jpg" alt="iPhone 14 Pro">
+    <h3>iPhone 14 Pro</h3>
+    <p class="precio">$1.200.000</p>
+    <button onclick="agregarAlCarrito('iPhone 14 Pro', 1200000)">Agregar al carrito</button>
+  </div>
+
+  <div class="producto">
+    <img src="img/samsung.jpg" alt="Samsung S23">
+    <h3>Samsung Galaxy S23</h3>
+    <p class="precio">$950.000</p>
+    <button onclick="agregarAlCarrito('Samsung Galaxy S23', 950000)">Agregar al carrito</button>
+  </div>
+
+  <div class="producto">
+    <img src="img/xiaomi.jpg" alt="Xiaomi Redmi Note 12">
+    <h3>Xiaomi Redmi Note 12</h3>
+    <p class="precio">$250.000</p>
+    <button onclick="agregarAlCarrito('Xiaomi Redmi Note 12', 250000)">Agregar al carrito</button>
+  </div>
+</section>
+
+<section id="ofertas" class="ofertas">
+  <h2>🔥 Ofertas de la semana</h2>
+  <p>Hasta 12 cuotas sin interés con tarjetas seleccionadas.</p>
+</section>
+
+<section id="contacto" class="contacto">
+  <h2>📞 Contacto</h2>
+  <p>WhatsApp: <a href="https://wa.me/5491123456789" target="_blank">Enviar mensaje</a></p>
+  <p>Email: contacto@celularesexpress.com</p>
+</section>
+
+<footer>
+  <p>© 2025 Celulares Express | Envíos a todo el país</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
